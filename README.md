@@ -25,6 +25,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2029-stone-game-ix](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -291,6 +292,7 @@
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3904-smallest-stable-index-ii) |
