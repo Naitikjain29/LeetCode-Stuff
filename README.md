@@ -9,6 +9,7 @@
 | [0027-remove-element](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0027-remove-element) |
 | [0046-permutations](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0046-permutations) |
 | [0066-plus-one](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0066-plus-one) |
+| [0137-single-number-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -80,6 +81,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/0137-single-number-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/1386-cinema-seat-allocation) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3644-maximum-k-to-sort-a-permutation) |
