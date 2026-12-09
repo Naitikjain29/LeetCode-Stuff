@@ -1,16 +1,23 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        HashMap<Integer,Integer> map = new HashMap<>();
-        int n = nums.length;
-        for(int i =0;i<n;i++){
-            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
-        }
 
-          for (int num : map.keySet()) {
-            if (map.get(num) == 1) {
-                return num;
+        int result = 0;
+
+        for (int i = 0; i < 32; i++) {
+
+            int count = 0;
+
+            for (int num : nums) {
+                if ((num & (1 << i)) != 0) {
+                    count++;
+                }
+            }
+
+            if (count % 3 != 0) {
+                result |= (1 << i);
             }
         }
-        return -1;
+
+        return result;
     }
 }
