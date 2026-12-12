@@ -47,6 +47,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3903-smallest-stable-index-i) |
@@ -77,6 +78,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Bit Manipulation
@@ -111,6 +113,7 @@
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -172,6 +175,7 @@
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
