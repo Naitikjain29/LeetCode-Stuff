@@ -48,6 +48,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3903-smallest-stable-index-i) |
@@ -212,6 +213,7 @@
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3693-climbing-stairs-ii](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Naitikjain29/LeetCode-Stuff/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Game Theory
 |  |
 | ------- |
