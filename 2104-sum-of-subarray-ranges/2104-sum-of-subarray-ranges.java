@@ -2,23 +2,60 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
 
-        long sum = 0;
         int n = nums.length;
 
-        for (int i = 0; i < n; i++) {
+        long sumMax = 0;
+        long sumMin = 0;
 
-            int min = nums[i];
-            int max = nums[i];
+        int[] stack = new int[n];
+        int top;
 
-            for (int j = i; j < n; j++) {
+        // Sum of subarray minimums
+        top = -1;
 
-                min = Math.min(min, nums[j]);
-                max = Math.max(max, nums[j]);
+        for (int i = 0; i <= n; i++) {
 
-                sum += (max - min);
+            while (top != -1 &&
+                  (i == n || nums[stack[top]] >= nums[i])) {
+
+                int mid = stack[top--];
+
+                int left = (top == -1) ? -1 : stack[top];
+                int right = i;
+
+                long count = (long)(mid - left) * (right - mid);
+
+                sumMin += nums[mid] * count;
+            }
+
+            if (i < n) {
+                stack[++top] = i;
             }
         }
 
-        return sum;
+        // Sum of subarray maximums
+        top = -1;
+
+        for (int i = 0; i <= n; i++) {
+
+            while (top != -1 &&
+                  (i == n || nums[stack[top]] <= nums[i])) {
+
+                int mid = stack[top--];
+
+                int left = (top == -1) ? -1 : stack[top];
+                int right = i;
+
+                long count = (long)(mid - left) * (right - mid);
+
+                sumMax += nums[mid] * count;
+            }
+
+            if (i < n) {
+                stack[++top] = i;
+            }
+        }
+
+        return sumMax - sumMin;
     }
 }
